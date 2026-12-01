@@ -2,7 +2,12 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
-  $('#year').textContent = new Date().getFullYear();
+  // Dot grids in the capabilities figures: one dot per country, language or niche
+  $$('.dots').forEach(el => {
+    const n = Number(el.dataset.dots) || 0;
+    el.style.setProperty('--cols', el.dataset.cols || 7);
+    el.innerHTML = '<i></i>'.repeat(n);
+  });
 
   // Nav border once the page scrolls
   const nav = $('#nav');
@@ -31,14 +36,6 @@
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   navLinks.forEach((_, id) => { const s = document.getElementById(id); if (s) sectionObserver.observe(s); });
-
-  // Fade sections in as they arrive
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('is-in'); revealObserver.unobserve(e.target); }
-    });
-  }, { threshold: 0.12 });
-  $$('.reveal').forEach(el => revealObserver.observe(el));
 
   // Hero diagram: light up the stage the dot is passing
   const loop = $('#heroLoop');
@@ -135,7 +132,6 @@
     els.output.innerHTML = '';
     p.output.forEach(o => { const li = document.createElement('li'); li.textContent = o; els.output.appendChild(li); });
     panel.setAttribute('aria-labelledby', tabs[i].id);
-    panel.classList.remove('swap'); void panel.offsetWidth; panel.classList.add('swap');
     if (focus) tabs[i].focus();
   }
 

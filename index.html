@@ -139,9 +139,8 @@
               <defs><path id="cyPath" d="M135 100 H425 V370 H135 Z"/></defs>
               <path d="M135 100 H425 V370 H135 Z" class="cycle__track"/>
               <path d="M135 100 H425 V370 H135 Z" class="cycle__flow"/>
-              <circle r="5" class="cycle__dot"><animateMotion dur="10s" repeatCount="indefinite"><mpath href="#cyPath"/></animateMotion></circle>
               <g class="cycle__card" transform="translate(15 40)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Model Output</text><text x="22" y="80" class="t2">answers and labels</text></g>
-              <g class="cycle__card cycle__card--hi" transform="translate(305 40)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Our Reviewers</text><text x="22" y="80" class="t2">fix, compare, flag</text></g>
+              <g class="cycle__card" transform="translate(305 40)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Our Reviewers</text><text x="22" y="80" class="t2">fix, compare, flag</text></g>
               <g class="cycle__card" transform="translate(305 310)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Your Criteria</text><text x="22" y="80" class="t2">accuracy, fairness, safety</text></g>
               <g class="cycle__card" transform="translate(15 310)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Fine-Tuning Data</text><text x="22" y="80" class="t2">feedback kept as examples</text></g>
               <text x="280" y="242" class="cycle__note">and round again</text>
@@ -157,8 +156,35 @@
         <div class="intro reveal">
           <p class="label">Capabilities</p>
           <h2>What We Can Deliver</h2>
-          
+          <div class="intro__body"><p>A vetted global network of specialists across languages, countries and professional niches, ready to staff a pilot and grow it to production volume.</p></div>
         </div>
+
+        <div class="net">
+          <div class="net__funnel">
+            <div class="funnel__row">
+              <div class="funnel__fig"><span class="funnel__n">60,098</span><span class="funnel__l">People in our talent pipeline</span></div>
+              <b class="funnel__bar"><i style="--w:100%"></i></b>
+            </div>
+            <div class="funnel__row">
+              <div class="funnel__fig"><span class="funnel__n">4,469</span><span class="funnel__l">Vetted and ready to work</span></div>
+              <b class="funnel__bar"><i class="hi" style="--w:7.4%"></i></b>
+            </div>
+            <p class="funnel__note"><strong>About 1 in 13</strong> people in the pipeline pass our vetting.</p>
+          </div>
+          <div class="net__tile">
+            <div class="net__head"><span class="net__n">49</span><span class="net__l">Approved countries</span></div>
+            <div class="dots" data-dots="49" data-cols="7" aria-hidden="true"></div>
+          </div>
+          <div class="net__tile">
+            <div class="net__head"><span class="net__n">63</span><span class="net__l">Languages covered</span></div>
+            <div class="dots" data-dots="63" data-cols="9" aria-hidden="true"></div>
+          </div>
+          <div class="net__tile">
+            <div class="net__head"><span class="net__n">14</span><span class="net__l">Specialist talent niches</span></div>
+            <div class="dots dots--big" data-dots="14" data-cols="7" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="net__note">Network figures as of December 2026. One dot is one country, language or niche.</p>
 
         <div class="cap-grid">
           <article class="cap reveal">
@@ -273,31 +299,47 @@
             <span class="qstep__n">1</span>
             <h3>Do Reviewers Agree?</h3>
             <p>We give the same item to different reviewers and compare their labels.</p>
-            <div class="qviz agree" aria-hidden="true"><span class="a">A</span><span class="eq">=</span><span class="b">B</span></div>
+            <div class="qviz agree" aria-hidden="true">
+              <div class="agree__row"><span>Reviewer A</span><i></i><i class="b"></i><i></i><i class="diff"></i><i class="b"></i></div>
+              <div class="agree__row"><span>Reviewer B</span><i></i><i class="b"></i><i></i><i class="diff b"></i><i class="b"></i></div>
+              <p class="qviz__cap">4 of 5 labels match. The odd one gets discussed.</p>
+            </div>
           </li>
           <li class="qstep reveal">
             <span class="qstep__n">2</span>
             <h3>Is Everything Covered?</h3>
             <p>We make sure each batch includes the conditions your AI will meet in real use.</p>
-            <div class="qviz cov" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="qviz cov" aria-hidden="true">
+              <div class="cov__grid"><span>Quiet</span><span>Noisy</span><span>Accents</span><span>Low light</span><span>Edge case</span><span class="gap">Rare</span></div>
+              <p class="qviz__cap">Gaps are flagged before the batch runs.</p>
+            </div>
           </li>
           <li class="qstep reveal">
             <span class="qstep__n">3</span>
             <h3>Spot Checks</h3>
             <p>Before anything ships, we pull a sample of accepted work and look at it again.</p>
-            <div class="qviz samp" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></div>
+            <div class="qviz samp" aria-hidden="true">
+              <div class="samp__grid"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></div>
+              <p class="qviz__cap">A sample of accepted items, re-checked.</p>
+            </div>
           </li>
           <li class="qstep reveal">
             <span class="qstep__n">4</span>
             <h3>Repeat Mistakes</h3>
             <p>We keep track of errors that keep coming back and fix the cause.</p>
-            <div class="qviz spark" aria-hidden="true"><svg viewBox="0 0 100 30"><path d="M0 6 L20 10 L40 9 L60 18 L80 22 L100 26"/></svg></div>
+            <div class="qviz repeat" aria-hidden="true">
+              <div class="repeat__bars"><i style="--h:100%"></i><i style="--h:78%"></i><i style="--h:60%"></i><i style="--h:42%"></i><i style="--h:28%"></i><i style="--h:16%"></i></div>
+              <p class="qviz__cap">Repeat errors fall batch by batch.</p>
+            </div>
           </li>
           <li class="qstep reveal">
             <span class="qstep__n">5</span>
             <h3>A Second Opinion</h3>
             <p>Subjective items go to another reviewer.</p>
-            <div class="qviz route" aria-hidden="true"><span>item</span><svg viewBox="0 0 40 20"><path d="M0 10h30M24 4l8 6-8 6"/></svg><span class="r2">reviewer 2</span></div>
+            <div class="qviz route" aria-hidden="true">
+              <div class="route__row"><span>Subjective item</span><svg viewBox="0 0 40 20"><path d="M0 10h30M24 4l8 6-8 6"/></svg><span class="r2">Reviewer 2</span></div>
+              <p class="qviz__cap">Nothing subjective ships on one opinion.</p>
+            </div>
           </li>
         </ol>
       </div>
@@ -340,49 +382,88 @@
 
         <div class="cases">
           <article class="case reveal">
-            <div class="case__viz cams" aria-hidden="true">
-              <div class="cam"><span>Cam 1</span><b></b></div>
-              <div class="cam"><span>Cam 2</span><b></b></div>
-              <div class="cam"><span>Cam 3</span><b></b></div>
-              <div class="cam"><span>Cam 4</span><b></b></div>
-              <div class="timeline"><i style="--l:8%;--w:18%"></i><i style="--l:34%;--w:12%"></i><i style="--l:55%;--w:22%"></i><i style="--l:84%;--w:10%"></i><em></em></div>
+            <div class="case__viz kpi" role="img" aria-label="Pilot closed at 114% of a 150-hour target. Client approval rose from 42% to 95.9%. The final batch passed client audit 100%.">
+              <div class="ring">
+                <svg viewBox="0 0 132 132" aria-hidden="true"><circle class="ring__track" cx="66" cy="66" r="52"/><circle class="ring__fill" cx="66" cy="66" r="52" pathLength="100" stroke-dasharray="100 100" transform="rotate(-90 66 66)"/><circle class="ring__over" cx="66" cy="66" r="61" pathLength="100" stroke-dasharray="14 100" transform="rotate(-90 66 66)"/></svg>
+                <div class="ring__c"><strong>114%</strong><span>of the 150-hour target</span><span class="ring__extra">+14% over</span></div>
+              </div>
+              <div class="hb">
+                <p class="hb__t">Client approval rate</p>
+                <div class="hb__r"><span>First batches</span><b><i style="--w:42%"></i></b><em>42%</em></div>
+                <div class="hb__r"><span>At close</span><b><i class="hi" style="--w:95.92%"></i></b><em>95.9%</em></div>
+                <p class="hb__t">Client audit, final batch</p>
+                <div class="hb__r"><span>Passed</span><b><i class="hi" style="--w:100%"></i></b><em>100%</em></div>
+              </div>
             </div>
             <h3>Warehouse Video Pilot</h3>
-            <p>We labeled timed events across four camera views. Before anything went to the client, a second reviewer went through it again to check the timing and that labels matched across cameras.</p>
+            <p>Frame-by-frame labels for every worker, movement and safety event across four camera views, delivered to the client's own storage in their format. The definition of correct changed four times in eight weeks, and every set was audited by a second reviewer before it reached the client.</p>
+            <ul class="case__stats">
+              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><strong>171.25</strong><span>Hours of video annotated</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="1.5"/><path d="M16 10l5-3v10l-5-3z"/></svg><strong>685</strong><span>Sets completed across 4 cameras</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>100%</strong><span>Audit pass on the final batch</span></li>
+            </ul>
           </article>
           <article class="case reveal">
-            <div class="case__viz calib" aria-hidden="true">
-              <div class="calib__row"><span>Reviewer 1</span><b style="--a:52%;--b:78%"></b></div>
-              <div class="calib__row"><span>Reviewer 2</span><b style="--a:92%;--b:80%"></b></div>
-              <div class="calib__row"><span>Reviewer 3</span><b style="--a:64%;--b:77%"></b></div>
+            <div class="case__viz kpi kpi--bars" role="img" aria-label="Human QA pass rate rose from 46.8% in week one to 67.2% in the final week. QA review time per task fell from 32 minutes to 11 minutes.">
+              <div class="hb">
+                <p class="hb__t">Human QA pass rate</p>
+                <div class="hb__r"><span>Week 1</span><b><i style="--w:46.8%"></i></b><em>46.8%</em></div>
+                <div class="hb__r"><span>Final week</span><b><i class="hi" style="--w:67.2%"></i></b><em>67.2%</em></div>
+              </div>
+              <div class="hb">
+                <p class="hb__t">QA review time per task <span class="hb__tag">&minus;66%</span></p>
+                <div class="hb__r"><span>At start</span><b><i style="--w:100%"></i></b><em>32 min</em></div>
+                <div class="hb__r"><span>At close</span><b><i class="hi" style="--w:34.4%"></i></b><em>11 min</em></div>
+              </div>
             </div>
             <h3>Healthcare AI Simulation</h3>
-            <p>Clinical reviewers scored model responses using one shared set of guidelines. As the simulation went on, the team used their feedback and regular calibration sessions to get the scores more consistent.</p>
+            <p>Clinicians, nurses, pharmacists, documentation specialists and medical coders scored AI answers against clinical rubrics. Every task got an AI score first, then a human QA review, and weekly calibration lifted pass rates while cutting review time by two thirds.</p>
+            <ul class="case__stats">
+              <li><svg class="ic" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg><strong>741</strong><span>Tasks across 13 clinical categories</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><strong>73</strong><span>Experts sourced across 5 domains</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>100%</strong><span>Of tasks checked by a human</span></li>
+            </ul>
           </article>
           <article class="case reveal">
-            <div class="case__viz rank" aria-hidden="true">
-              <div class="rank__q"><span>Query</span><i></i><i class="short"></i></div>
-              <div class="rank__list">
-                <div class="rank__row"><b>1</b><i style="--w:82%"></i><em>4.8</em></div>
-                <div class="rank__row"><b>2</b><i style="--w:64%"></i><em>3.9</em></div>
-                <div class="rank__row"><b>3</b><i style="--w:46%"></i><em>2.7</em></div>
+            <div class="case__viz kpi kpi--bars" role="img" aria-label="2,075 open-ended and 1,671 closed-ended cases qualified against 2,000-case targets. Our team handled 73.3% of closed-ended QA cases, against an average of 5.4% for each of five other vendors.">
+              <div class="hb">
+                <p class="hb__t">Qualified cases <span class="hb__key">target 2,000</span></p>
+                <div class="hb__r"><span>Open-ended</span><b class="tgt" style="--t:95.2%"><i class="hi" style="--w:98.8%"></i></b><em>2,075</em></div>
+                <div class="hb__r"><span>Closed-ended</span><b class="tgt" style="--t:95.2%"><i style="--w:79.6%"></i></b><em>1,671</em></div>
               </div>
-              <div class="rank__tags"><span>Medicine</span><span>Law</span><span>Finance</span></div>
+              <div class="hb">
+                <p class="hb__t">Share of closed-ended QA cases</p>
+                <div class="hb__r"><span>Our team</span><b><i class="hi" style="--w:73.26%"></i></b><em>73.3%</em></div>
+                <div class="hb__r"><span>Other vendors, avg.</span><b><i style="--w:5.35%"></i></b><em>5.4%</em></div>
+              </div>
             </div>
             <h3>Text and Model Evaluation</h3>
-            <p>Search relevance, ranking model responses, and scoring rubrics in several languages for medicine, law and finance.</p>
+            <p>We reviewed golden responses and scoring rubrics and corrected them until they were free of all P0 errors, across general, medical, finance and law domains. Our domain experts were 90% of the QA team, with a third-level review on top.</p>
+            <ul class="case__stats">
+              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><strong>8</strong><span>Languages, from Arabic to Vietnamese</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><strong>4</strong><span>Domains: general, medical, finance, law</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><strong>11</strong><span>Of our reviewers hired by the client as QAs</span></li>
+            </ul>
           </article>
           <article class="case reveal">
-            <div class="case__viz speech" aria-hidden="true">
-              <div class="speech__wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><em></em></div>
-              <div class="speech__track">
-                <span class="spk spk--a" style="--l:2%;--w:40%">Speaker A &middot; Thai</span>
-                <span class="spk spk--b" style="--l:46%;--w:52%">Speaker B &middot; Arabic</span>
+            <div class="case__viz kpi" role="img" aria-label="199,272 of 200,000 cases delivered, 99.6%. QA scores of 94.0% for Arabic and 91.3% for Thai, both above the 90% bar.">
+              <div class="ring">
+                <svg viewBox="0 0 132 132" aria-hidden="true"><circle class="ring__track" cx="66" cy="66" r="52"/><circle class="ring__fill" cx="66" cy="66" r="52" pathLength="100" stroke-dasharray="99.6 100" transform="rotate(-90 66 66)"/></svg>
+                <div class="ring__c"><strong>199,272</strong><span>of 200,000 cases delivered</span></div>
               </div>
-              <div class="speech__text"><i style="--w:38%"></i><i style="--w:22%"></i><i style="--w:30%"></i></div>
+              <div class="hb">
+                <p class="hb__t">QA score by language <span class="hb__key">90% bar</span></p>
+                <div class="hb__r"><span>Arabic</span><b class="tgt" style="--t:90%"><i class="hi" style="--w:94%"></i></b><em>94.0%</em></div>
+                <div class="hb__r"><span>Thai</span><b class="tgt" style="--t:90%"><i class="hi" style="--w:91.3%"></i></b><em>91.3%</em></div>
+              </div>
             </div>
             <h3>Speech and Audio</h3>
-            <p>Thai and Arabic ASR annotation, evaluating speech recognition across languages, speaker identification, and pilots evaluating audio captions.</p>
+            <p>Arabic and Thai transcription for an ASR training set. Focused coaching and calibration took the Arabic queue from early quality gaps to consistently above 90% QA. We also run speaker identification, speech recognition evaluation across languages and audio caption pilots.</p>
+            <ul class="case__stats">
+              <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12h1M8 8v8M12 5v14M16 9v6M20 11v2"/></svg><strong>200K</strong><span>Case ASR training set</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><strong>169</strong><span>Transcribers at full scale</span></li>
+              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>90%+</strong><span>QA held in both languages</span></li>
+            </ul>
           </article>
         </div>
       </div>
@@ -434,7 +515,7 @@
           <p>Send us the task, a representative sample and the volume you're aiming for. We'll come back with a pilot plan that shows sample outputs, the QA checks we'd run and how we'd scale it.</p>
         </div>
         <div class="cta__action">
-          <a class="btn btn--light" href="mailto:support@agentsonly.com?subject=Annotation%20pilot">Email support@agentsonly.com</a>
+          <a class="btn btn--light" href="mailto:rstaines@agentsonly.com?subject=Annotation%20pilot">Email rstaines@agentsonly.com</a>
           <a class="cta__site" href="https://www.agentsonly.com/" target="_blank" rel="noopener">Visit agentsonly.com <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
@@ -443,11 +524,12 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <img src="/assets/logo-full.png" alt="Agents Only" width="150" height="56" class="footer__logo" />
+      <p class="footer__co"><strong>Agents Only Technologies Inc.</strong> &middot; A Teleperformance Company</p>
       <nav class="footer__links" aria-label="Footer">
-        <a href="#capabilities">Capabilities</a><a href="#services">Services</a><a href="#quality">Quality</a><a href="#solutions">New Work</a><a href="#pilot">Pilots</a><a href="mailto:support@agentsonly.com">Contact</a><a href="https://www.agentsonly.com/" target="_blank" rel="noopener">agentsonly.com</a>
+        <a href="https://www.agentsonly.com/" target="_blank" rel="noopener">agentsonly.com</a>
+        <a href="https://aomarketplace.com/signin?redirect=%2F" target="_blank" rel="noopener">Marketplace</a>
+        <a href="mailto:rstaines@agentsonly.com">rstaines@agentsonly.com</a>
       </nav>
-      <p class="footer__copy">&copy; <span id="year">2026</span> Agents Only Technologies</p>
     </div>
   </footer>
 
