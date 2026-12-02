@@ -55,6 +55,25 @@
     requestAnimationFrame(update);
   }
 
+  // Human-in-the-loop diagram: light up the card nearest the moving dot
+  const cycle = $('#hitlCycle');
+  if (cycle) {
+    const cards = $$('.cycle__card', cycle);           // in path order
+    const STOPS = [0, 290, 560, 850], LEN = 1120, DUR = 10;
+    let lit = -1;
+    const tick = () => {
+      const d = ((cycle.getCurrentTime() % DUR) / DUR) * LEN;
+      let best = 0, bestGap = Infinity;
+      STOPS.forEach((s, k) => {
+        const gap = Math.min(Math.abs(d - s), LEN - Math.abs(d - s));
+        if (gap < bestGap) { bestGap = gap; best = k; }
+      });
+      if (best !== lit) { cards.forEach((c, k) => c.classList.toggle('is-active', k === best)); lit = best; }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
   // Pilot designs
   const PILOTS = [
     {

@@ -26,6 +26,7 @@
       </a>
       <nav class="nav__links" id="navLinks" aria-label="Primary">
         <a href="#annotation">What We Do</a>
+        <a href="#practice">Our Work</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#services">Services</a>
         <a href="#quality">Quality</a>
@@ -135,10 +136,11 @@
             <p>They judge every item against the accuracy, fairness and safety criteria agreed for your project. Their feedback doesn't get thrown away either. It becomes examples your team can use to fine-tune how the model behaves.</p>
           </div>
           <figure class="hitl__figure reveal">
-            <svg viewBox="5 28 550 414" class="cycle" role="img" aria-label="Model output goes to reviewers, who check it against your criteria. Their feedback becomes fine-tuning examples, which improve the model's next output.">
+            <svg viewBox="5 28 550 414" class="cycle" id="hitlCycle" role="img" aria-label="Model output goes to reviewers, who check it against your criteria. Their feedback becomes fine-tuning examples, which improve the model's next output.">
               <defs><path id="cyPath" d="M135 100 H425 V370 H135 Z"/></defs>
               <path d="M135 100 H425 V370 H135 Z" class="cycle__track"/>
               <path d="M135 100 H425 V370 H135 Z" class="cycle__flow"/>
+              <circle r="6" class="cycle__dot"><animateMotion dur="10s" repeatCount="indefinite"><mpath href="#cyPath"/></animateMotion></circle>
               <g class="cycle__card" transform="translate(15 40)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Model Output</text><text x="22" y="80" class="t2">answers and labels</text></g>
               <g class="cycle__card" transform="translate(305 40)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Our Reviewers</text><text x="22" y="80" class="t2">fix, compare, flag</text></g>
               <g class="cycle__card" transform="translate(305 310)"><rect width="240" height="120" rx="10"/><text x="22" y="50" class="t1">Your Criteria</text><text x="22" y="80" class="t2">accuracy, fairness, safety</text></g>
@@ -146,6 +148,173 @@
               <text x="280" y="242" class="cycle__note">and round again</text>
             </svg>
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERED -->
+    <section class="section section--rule" id="practice">
+      <div class="container">
+        <div class="intro reveal">
+          <p class="label">Our Work</p>
+          <h2>What We Delivered</h2>
+          <div class="intro__body"><p>Four recent programmes. Each figure says what it measures, and the line under it explains where it comes from.</p></div>
+        </div>
+
+        <div class="dlist">
+
+          <article class="dcase reveal">
+            <div class="dcase__about">
+              <span class="dcase__tag">Video &middot; Physical AI</span>
+              <h3>Warehouse Video Annotation</h3>
+              <p>Warehouse footage from four camera angles, labelled frame by frame: every worker, movement and safety event, so a model can learn what is happening in a physical space. Delivered to the client's storage in their own format.</p>
+              <ul class="dcase__facts"><li>150-hour pilot</li><li>4 camera angles</li><li>8 weeks</li><li>Guidelines changed 4 times</li></ul>
+            </div>
+            <div class="dcase__metrics">
+              <div class="metric">
+                <p class="metric__what">Video delivered against the target</p>
+                <p class="metric__num">114%</p>
+                <div class="mviz">
+                  <b class="mbar" style="--t:87.6%"><i class="hi" style="--w:100%"></i></b>
+                  <div class="mbar__legend"><span><i class="mk"></i>Target 150 h</span><span>Delivered 171.25 h</span></div>
+                </div>
+                <p class="metric__why">The pilot was scoped at 150 hours of annotated video. We delivered 171.25 hours, 685 sets in all.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">Work the client approved</p>
+                <p class="metric__num">95.9% <span>up from 42%</span></p>
+                <div class="mviz">
+                  <div class="mcmp__r"><span>First batches</span><b class="mbar"><i style="--w:42%"></i></b><em>42%</em></div>
+                  <div class="mcmp__r"><span>At close</span><b class="mbar"><i class="hi" style="--w:95.92%"></i></b><em>95.9%</em></div>
+                </div>
+                <p class="metric__why">The share of our submitted work the client accepted. It rose as our leads corrected work alongside the teams.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">Client audit pass rate, final batch</p>
+                <p class="metric__num">100%</p>
+                <div class="mviz">
+                  <b class="mbar"><i class="hi" style="--w:100%"></i></b>
+                  <div class="mbar__legend"><span>Every reworked set passed</span></div>
+                </div>
+                <p class="metric__why">"All the reworks provided have passed Audit 100%." The client, on the final batch.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dcase reveal">
+            <div class="dcase__about">
+              <span class="dcase__tag">Expert evaluation &middot; Healthcare</span>
+              <h3>Healthcare AI Simulation</h3>
+              <p>Clinicians, nurses, pharmacists, documentation specialists and medical coders reviewed AI answers to clinical tasks against a scoring rubric. Every task was scored by an AI judge first, then checked by a human QA expert.</p>
+              <ul class="dcase__facts"><li>3 weeks</li><li>13 task categories</li><li>73 experts sourced, 42 active</li><li>2 layers of QA</li></ul>
+            </div>
+            <div class="dcase__metrics">
+              <div class="metric">
+                <p class="metric__what">Clinical tasks completed</p>
+                <p class="metric__num">741</p>
+                <div class="mviz">
+                  <div class="mseg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="mbar__legend"><span>One block per healthcare category, 13 in all</span></div>
+                </div>
+                <p class="metric__why">Practice tasks covering triage, discharge summaries, prior authorisation, medical coding and more.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">Tasks passing human QA, per week</p>
+                <p class="metric__num">67.2% <span>up from 46.8%</span></p>
+                <div class="mviz">
+                  <div class="mcmp__r"><span>Week 1</span><b class="mbar"><i style="--w:46.8%"></i></b><em>46.8%</em></div>
+                  <div class="mcmp__r"><span>Final week</span><b class="mbar"><i class="hi" style="--w:67.2%"></i></b><em>67.2%</em></div>
+                </div>
+                <p class="metric__why">Weekly feedback and calibration with each expert lifted the pass rate by more than 20 points.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">Time for QA to review one task</p>
+                <p class="metric__num">11 min <span>down from 32 min</span></p>
+                <div class="mviz">
+                  <div class="mcmp__r"><span>At start</span><b class="mbar"><i style="--w:100%"></i></b><em>32 min</em></div>
+                  <div class="mcmp__r"><span>At close</span><b class="mbar"><i class="hi" style="--w:34.4%"></i></b><em>11 min</em></div>
+                </div>
+                <p class="metric__why">Reviewers got 66% faster through feedback loops, better tooling and a tighter workflow.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dcase reveal">
+            <div class="dcase__about">
+              <span class="dcase__tag">Text &middot; Model evaluation</span>
+              <h3>Golden Response and Rubric Review</h3>
+              <p>We reviewed the model's reference answers (golden responses) and the rubrics used to score it, and corrected them until they were free of every critical (P0) error. Domain experts made up 90% of our QA team.</p>
+              <ul class="dcase__facts"><li>8 languages</li><li>General, medical, finance, law</li><li>Open and closed-ended queues</li><li>3 levels of review</li></ul>
+            </div>
+            <div class="dcase__metrics">
+              <div class="metric">
+                <p class="metric__what">Open-ended cases qualified</p>
+                <p class="metric__num">2,075</p>
+                <div class="mviz">
+                  <b class="mbar" style="--t:96.4%"><i class="hi" style="--w:100%"></i></b>
+                  <div class="mbar__legend"><span><i class="mk"></i>Target 2,000</span><span>Delivered 2,075</span></div>
+                </div>
+                <p class="metric__why">Cases that passed the client's quality bar, beating the 2,000-case target.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">Share of the client's QA cases given to us</p>
+                <p class="metric__num">73% <span>vs 5% per other vendor</span></p>
+                <div class="mviz">
+                  <div class="mcmp__r"><span>Our team</span><b class="mbar"><i class="hi" style="--w:73.26%"></i></b><em>73.3%</em></div>
+                  <div class="mcmp__r"><span>Other vendors</span><b class="mbar"><i style="--w:5.35%"></i></b><em>5.4%</em></div>
+                </div>
+                <p class="metric__why">The client gave us 893 closed-ended QA cases, against an average of 65 for each of five other vendors.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">Our reviewers hired by the client</p>
+                <p class="metric__num">11</p>
+                <div class="mviz">
+                  <div class="mpeople" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="mbar__legend"><span>One figure per person</span></div>
+                </div>
+                <p class="metric__why">The client took on 11 of our people directly as its own QA reviewers.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dcase reveal">
+            <div class="dcase__about">
+              <span class="dcase__tag">Speech &middot; ASR</span>
+              <h3>Arabic and Thai Speech Transcription</h3>
+              <p>Transcription for a 200,000-case dataset used to train a speech recognition (ASR) model. Focused coaching took the Arabic queue from early quality gaps to consistently above 90%.</p>
+              <ul class="dcase__facts"><li>200,000 cases</li><li>Arabic and Thai</li><li>169 transcribers at peak</li><li>Timeline extended to protect quality</li></ul>
+            </div>
+            <div class="dcase__metrics">
+              <div class="metric">
+                <p class="metric__what">Cases delivered</p>
+                <p class="metric__num">99.6%</p>
+                <div class="mviz">
+                  <b class="mbar"><i class="hi" style="--w:99.6%"></i></b>
+                  <div class="mbar__legend"><span>199,272 of 200,000 cases</span></div>
+                </div>
+                <p class="metric__why">Nearly the full set, delivered while the client kept adding new cases.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">QA score, Arabic</p>
+                <p class="metric__num">94.0%</p>
+                <div class="mviz">
+                  <b class="mbar" style="--t:90%"><i class="hi" style="--w:94%"></i></b>
+                  <div class="mbar__legend"><span><i class="mk"></i>90% quality bar</span></div>
+                </div>
+                <p class="metric__why">The client's own quality score for our Arabic transcripts.</p>
+              </div>
+              <div class="metric">
+                <p class="metric__what">QA score, Thai</p>
+                <p class="metric__num">91.3%</p>
+                <div class="mviz">
+                  <b class="mbar" style="--t:90%"><i class="hi" style="--w:91.3%"></i></b>
+                  <div class="mbar__legend"><span><i class="mk"></i>90% quality bar</span></div>
+                </div>
+                <p class="metric__why">The client's own quality score for our Thai transcripts.</p>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -372,103 +541,6 @@
       </div>
     </section>
 
-    <!-- PRACTICE -->
-    <section class="section section--dark" id="practice">
-      <div class="container">
-        <div class="intro reveal">
-          <p class="label">Our Work</p>
-          <h2>Recent Work and Experience</h2>
-        </div>
-
-        <div class="cases">
-          <article class="case reveal">
-            <div class="case__viz kpi" role="img" aria-label="Pilot closed at 114% of a 150-hour target. Client approval rose from 42% to 95.9%. The final batch passed client audit 100%.">
-              <div class="ring">
-                <svg viewBox="0 0 132 132" aria-hidden="true"><circle class="ring__track" cx="66" cy="66" r="52"/><circle class="ring__fill" cx="66" cy="66" r="52" pathLength="100" stroke-dasharray="100 100" transform="rotate(-90 66 66)"/><circle class="ring__over" cx="66" cy="66" r="61" pathLength="100" stroke-dasharray="14 100" transform="rotate(-90 66 66)"/></svg>
-                <div class="ring__c"><strong>114%</strong><span>of the 150-hour target</span><span class="ring__extra">+14% over</span></div>
-              </div>
-              <div class="hb">
-                <p class="hb__t">Client approval rate</p>
-                <div class="hb__r"><span>First batches</span><b><i style="--w:42%"></i></b><em>42%</em></div>
-                <div class="hb__r"><span>At close</span><b><i class="hi" style="--w:95.92%"></i></b><em>95.9%</em></div>
-                <p class="hb__t">Client audit, final batch</p>
-                <div class="hb__r"><span>Passed</span><b><i class="hi" style="--w:100%"></i></b><em>100%</em></div>
-              </div>
-            </div>
-            <h3>Warehouse Video Pilot</h3>
-            <p>Frame-by-frame labels for every worker, movement and safety event across four camera views, delivered to the client's own storage in their format. The definition of correct changed four times in eight weeks, and every set was audited by a second reviewer before it reached the client.</p>
-            <ul class="case__stats">
-              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><strong>171.25</strong><span>Hours of video annotated</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="1.5"/><path d="M16 10l5-3v10l-5-3z"/></svg><strong>685</strong><span>Sets completed across 4 cameras</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>100%</strong><span>Audit pass on the final batch</span></li>
-            </ul>
-          </article>
-          <article class="case reveal">
-            <div class="case__viz kpi kpi--bars" role="img" aria-label="Human QA pass rate rose from 46.8% in week one to 67.2% in the final week. QA review time per task fell from 32 minutes to 11 minutes.">
-              <div class="hb">
-                <p class="hb__t">Human QA pass rate</p>
-                <div class="hb__r"><span>Week 1</span><b><i style="--w:46.8%"></i></b><em>46.8%</em></div>
-                <div class="hb__r"><span>Final week</span><b><i class="hi" style="--w:67.2%"></i></b><em>67.2%</em></div>
-              </div>
-              <div class="hb">
-                <p class="hb__t">QA review time per task <span class="hb__tag">&minus;66%</span></p>
-                <div class="hb__r"><span>At start</span><b><i style="--w:100%"></i></b><em>32 min</em></div>
-                <div class="hb__r"><span>At close</span><b><i class="hi" style="--w:34.4%"></i></b><em>11 min</em></div>
-              </div>
-            </div>
-            <h3>Healthcare AI Simulation</h3>
-            <p>Clinicians, nurses, pharmacists, documentation specialists and medical coders scored AI answers against clinical rubrics. Every task got an AI score first, then a human QA review, and weekly calibration lifted pass rates while cutting review time by two thirds.</p>
-            <ul class="case__stats">
-              <li><svg class="ic" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg><strong>741</strong><span>Tasks across 13 clinical categories</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><strong>73</strong><span>Experts sourced across 5 domains</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>100%</strong><span>Of tasks checked by a human</span></li>
-            </ul>
-          </article>
-          <article class="case reveal">
-            <div class="case__viz kpi kpi--bars" role="img" aria-label="2,075 open-ended and 1,671 closed-ended cases qualified against 2,000-case targets. Our team handled 73.3% of closed-ended QA cases, against an average of 5.4% for each of five other vendors.">
-              <div class="hb">
-                <p class="hb__t">Qualified cases <span class="hb__key">target 2,000</span></p>
-                <div class="hb__r"><span>Open-ended</span><b class="tgt" style="--t:95.2%"><i class="hi" style="--w:98.8%"></i></b><em>2,075</em></div>
-                <div class="hb__r"><span>Closed-ended</span><b class="tgt" style="--t:95.2%"><i style="--w:79.6%"></i></b><em>1,671</em></div>
-              </div>
-              <div class="hb">
-                <p class="hb__t">Share of closed-ended QA cases</p>
-                <div class="hb__r"><span>Our team</span><b><i class="hi" style="--w:73.26%"></i></b><em>73.3%</em></div>
-                <div class="hb__r"><span>Other vendors, avg.</span><b><i style="--w:5.35%"></i></b><em>5.4%</em></div>
-              </div>
-            </div>
-            <h3>Text and Model Evaluation</h3>
-            <p>We reviewed golden responses and scoring rubrics and corrected them until they were free of all P0 errors, across general, medical, finance and law domains. Our domain experts were 90% of the QA team, with a third-level review on top.</p>
-            <ul class="case__stats">
-              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><strong>8</strong><span>Languages, from Arabic to Vietnamese</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><strong>4</strong><span>Domains: general, medical, finance, law</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><strong>11</strong><span>Of our reviewers hired by the client as QAs</span></li>
-            </ul>
-          </article>
-          <article class="case reveal">
-            <div class="case__viz kpi" role="img" aria-label="199,272 of 200,000 cases delivered, 99.6%. QA scores of 94.0% for Arabic and 91.3% for Thai, both above the 90% bar.">
-              <div class="ring">
-                <svg viewBox="0 0 132 132" aria-hidden="true"><circle class="ring__track" cx="66" cy="66" r="52"/><circle class="ring__fill" cx="66" cy="66" r="52" pathLength="100" stroke-dasharray="99.6 100" transform="rotate(-90 66 66)"/></svg>
-                <div class="ring__c"><strong>199,272</strong><span>of 200,000 cases delivered</span></div>
-              </div>
-              <div class="hb">
-                <p class="hb__t">QA score by language <span class="hb__key">90% bar</span></p>
-                <div class="hb__r"><span>Arabic</span><b class="tgt" style="--t:90%"><i class="hi" style="--w:94%"></i></b><em>94.0%</em></div>
-                <div class="hb__r"><span>Thai</span><b class="tgt" style="--t:90%"><i class="hi" style="--w:91.3%"></i></b><em>91.3%</em></div>
-              </div>
-            </div>
-            <h3>Speech and Audio</h3>
-            <p>Arabic and Thai transcription for an ASR training set. Focused coaching and calibration took the Arabic queue from early quality gaps to consistently above 90% QA. We also run speaker identification, speech recognition evaluation across languages and audio caption pilots.</p>
-            <ul class="case__stats">
-              <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 12h1M8 8v8M12 5v14M16 9v6M20 11v2"/></svg><strong>200K</strong><span>Case ASR training set</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg><strong>169</strong><span>Transcribers at full scale</span></li>
-              <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>90%+</strong><span>QA held in both languages</span></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- PILOT -->
     <section class="section" id="pilot">
       <div class="container">
@@ -509,14 +581,21 @@
 
     <!-- CTA -->
     <section class="cta" id="contact">
-      <div class="container cta__inner reveal">
-        <div>
-          <h2>Start with a Sample</h2>
-          <p>Send us the task, a representative sample and the volume you're aiming for. We'll come back with a pilot plan that shows sample outputs, the QA checks we'd run and how we'd scale it.</p>
-        </div>
-        <div class="cta__action">
-          <a class="btn btn--light" href="mailto:rstaines@agentsonly.com?subject=Annotation%20pilot">Email rstaines@agentsonly.com</a>
-          <a class="cta__site" href="https://www.agentsonly.com/" target="_blank" rel="noopener">Visit agentsonly.com <span aria-hidden="true">&rarr;</span></a>
+      <div class="container">
+        <div class="cta__card">
+          <span class="cta__arc cta__arc--tl" aria-hidden="true"></span>
+          <span class="cta__arc cta__arc--br" aria-hidden="true"></span>
+          <h2>Got data that needs a human touch?</h2>
+          <p>Send us a sample, tell us the task, and share your target volume. We'll come back with a pilot plan built around it.</p>
+          <ol class="cta__steps">
+            <li><b>1</b>A sample</li>
+            <li><b>2</b>The task</li>
+            <li><b>3</b>Target volume</li>
+          </ol>
+          <div class="cta__actions">
+            <a class="cta__btn" href="mailto:rstaines@agentsonly.com?subject=Annotation%20pilot">Email rstaines@agentsonly.com <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="cta__btn cta__btn--ghost" href="https://www.agentsonly.com/" target="_blank" rel="noopener">Visit agentsonly.com</a>
+          </div>
         </div>
       </div>
     </section>
